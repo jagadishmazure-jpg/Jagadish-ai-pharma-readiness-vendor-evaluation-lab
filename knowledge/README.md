@@ -1,0 +1,1 @@
+# Knowledge notes\n\nEstablish before expanding: readiness items, decision support, vendor field-level evidence. Fictional examples only.\n
